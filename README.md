@@ -1,4 +1,4 @@
-# S&P Global (sp-global)
+# S&P Global
 
 <!-- API-EVANGELIST-PROVENANCE:BEGIN -->
 > ### About this repository
@@ -66,327 +66,292 @@
 
 S&P Global (NYSE SPGI) is the parent of S&P Global Ratings, S&P Global Market Intelligence, S&P Dow Jones Indices, S&P Global Commodity Insights (Platts), S&P Global Mobility, and S&P Global Sustainable1. Its public developer surface is anchored by Kensho Technologies (a wholly-owned S&P Global AI subsidiary) which ships REST APIs for the S&P Global LLM-ready API (kFinance), Extract, NERD, Scribe, and the Grounding Agent, plus the S&P Capital IQ Pro and Marketplace data products distributed through the S&P Global Marketplace.
 
-**APIs.json:** [https://raw.githubusercontent.com/api-evangelist/sp-global/refs/heads/main/apis.yml](https://raw.githubusercontent.com/api-evangelist/sp-global/refs/heads/main/apis.yml)
+**Areas:** Capital IQ · Commodity Insights · Credit Ratings · Document Extraction · ESG · Financial Data · Index Data · LLM · MCP · Market Intelligence · Mobility · Named Entity Recognition
 
-## Scope
+## S&P Global on APIs.io
 
-- **Position:** Consuming
-- **Access:** 3rd-Party
+Everything profiled for S&P Global is published on APIs.io rather than in this repository. Start at the provider page — **[apis.io/providers/sp-global/](https://apis.io/providers/sp-global/)** — or go straight to one of the APIs or properties below.
 
-## Tags
+### APIs (12)
 
-- Capital IQ
-- Commodity Insights
-- Credit Ratings
-- Document Extraction
-- ESG
-- Financial Data
-- Index Data
-- LLM
-- MCP
-- Market Intelligence
-- Mobility
-- Named Entity Recognition
-- Speech to Text
+- [S&P Global LLM-Ready API (kFinance)](https://apis.io/apis/sp-global/kensho-llm-ready-api/) — REST API and Model Context Protocol server exposing S&P Capital IQ Financials, Market Data, Business Relationships, Earnings Call Transcripts, Company…
+- [Kensho Extract API](https://apis.io/apis/sp-global/kensho-extract-api/) — Transforms unstructured PDF and image documents into machine-readable JSON, identifying titles, subtitles, paragraphs, tables, and footers in natural…
+- [Kensho NERD API](https://apis.io/apis/sp-global/kensho-nerd-api/) — Named-Entity Recognition and Disambiguation REST service linking text mentions to S&P Capital IQ company identifiers and to Wikimedia entities (people,…
+- [Kensho Scribe Batch API v2](https://apis.io/apis/sp-global/kensho-scribe-batch-v2-api/) — Asynchronous audio and video transcription REST API. POST a media file to start a transcription job, then poll the transcription ID for completion.…
+- [Kensho Scribe Real Time API](https://apis.io/apis/sp-global/kensho-scribe-realtime-api/) — Real-time streaming transcription over a WebSocket at wss://scribe.kensho.com/ws. Clients send an Authenticate message with a Kensho OIDC access token, then…
+- [Kensho Scribe Batch API v1](https://apis.io/apis/sp-global/kensho-scribe-batch-v1-api/) — Legacy v1 batch transcription endpoint (POST /api/v1/transcription). Superseded by the v2 batch API which decouples submission from result retrieval.…
+- [Kensho Grounding Agent (Alpha)](https://apis.io/apis/sp-global/kensho-grounding-agent/) — Data retrieval service that translates natural-language queries into structured retrieval tasks across S&P Global AI-ready datasets. Returns answers with…
+- [S&P Capital IQ Pro](https://apis.io/apis/sp-global/sp-capital-iq-pro/) — Flagship desktop and API platform for S&P Global Market Intelligence — company fundamentals, ownership, transactions, estimates, news, screening, charting,…
+- [S&P Global Marketplace](https://apis.io/apis/sp-global/sp-marketplace/) — Data and analytics catalog spanning S&P Global business units (Market Intelligence, Ratings, Commodity Insights/Platts, Mobility, Sustainable1, Indices, Dow…
+- [S&P Capital IQ Market Intelligence API](https://apis.io/apis/sp-global/market-intelligence/) — Comprehensive financial data API providing access to fundamental data, industry-specific and segment data, valuations and pricing, S&P Global Credit Ratings…
+- [S&P Global Marketplace Catalog API](https://apis.io/apis/sp-global/marketplace-catalog/) — API providing programmatic access to the S&P Global Marketplace catalog of premium fundamental and alternative datasets. Enables discovery and integration…
+- [S&P Global Funding Rounds API](https://apis.io/apis/sp-global/sp-global-funding-rounds-api/) — The Funding Rounds API from S&P Global — 2 operation(s) for funding rounds.
 
-## Timestamps
+### Published properties
 
-- **Created:** 2026-05-23
-- **Modified:** 2026-05-29
+Each property below is a page on APIs.io carrying the machine-readable artifact and what it says.
 
-## APIs
+#### AsyncAPI (1)
 
-### S&P Global LLM-Ready API (kFinance)
+Event-driven and webhook contracts.
 
-REST API and Model Context Protocol server exposing S&P Capital IQ Financials, Market Data, Business Relationships, Earnings Call Transcripts, Company Intelligence, M&A Transactions, and Global Securities information to LLMs and agentic AI applications. Distributed via the kensho-kfinance Python library and an MCP server compatible with Claude, ChatGPT, Microsoft Copilot Studio, Amazon QuickSuite, Databricks, and Mistral. 60 documented REST endpoints across companies, securities, statements, estimates, transcripts, mergers, funding rounds, and identifier crosswalks.
+- [Kensho Scribe Real Time API](https://apis.io/asyncapis/sp-global/kensho-scribe-realtime-asyncapi/)
 
-- **Human URL:** [https://docs.kensho.com/llmreadyapi](https://docs.kensho.com/llmreadyapi)
-- **Base URL:** `https://kfinance.kensho.com`
+#### Event channels (1)
 
-#### Tags
+Individual events and webhooks the provider emits.
 
-- Financial Data
-- Capital IQ
-- LLM
-- MCP
-- Agents
-- Market Intelligence
-
-#### Properties
+- [/](https://apis.io/channels/sp-global/untitled/)
 
-- [OpenAPI](openapi/kensho-llmready-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/kensho-llmready.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-llmready.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://docs.kensho.com/llmreadyapi)
-- [API Reference](https://docs.kensho.com/llmreadyapi/api)
-- [Overview](https://docs.kensho.com/llmreadyapi/overview)
-- [SDK](https://pypi.org/project/kensho-kfinance/)
-- [SDK](https://github.com/kensho-technologies/kfinance)
-- [Sandbox](https://github.com/kensho-technologies/llm-ready-api-examples)
-- [M C P Server](https://docs.kensho.com/llmreadyapi/mcp)
-- [SDK](https://github.com/kensho-technologies/spglobal-agent-skills)
-- [Authentication](https://docs.kensho.com/authentication)
-- [Sign Up](https://www.marketplace.spglobal.com/en/solutions/kensho-llm-ready-api-%28a156fe9f-5564-4f60-a624-95d8645dc98f%29)
-- [JSON-LD](json-ld/sp-global-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
+#### MCP servers (2)
 
-### Kensho Extract API
+Model Context Protocol servers that expose the API to agents.
 
-Transforms unstructured PDF and image documents into machine-readable JSON, identifying titles, subtitles, paragraphs, tables, and footers in natural reading order. Optional OCR and Figure Extraction (FigEx). REST API at extract.kensho.com with asynchronous extractions and presigned upload/download URLs.
+- [kFinance MCP server (stdio, SSE, streamable-http transports)](https://apis.io/servers/sp-global/kfinance-mcp-server-stdio-sse-streamable-http-transports/)
+- [spglobal-kfinance](https://apis.io/servers/sp-global/spglobal-kfinance/)
 
-- **Human URL:** [https://docs.kensho.com/extract](https://docs.kensho.com/extract)
-- **Base URL:** `https://extract.kensho.com`
-
-#### Tags
-
-- Document Extraction
-- OCR
-- PDF
-- Tables
-- Unstructured Data
-
-#### Properties
-
-- [OpenAPI](openapi/kensho-extract-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/kensho-extract.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-extract.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://docs.kensho.com/extract)
-- [API Reference](https://docs.kensho.com/extract/api)
-- [Quickstart](https://docs.kensho.com/extract/quickstart)
-- [Tutorials](https://docs.kensho.com/extract/toolkit)
-- [Authentication](https://docs.kensho.com/authentication)
-- [Sign Up](https://kensho.com/extract)
-- [JSON-LD](json-ld/sp-global-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-### Kensho NERD API
-
-Named-Entity Recognition and Disambiguation REST service linking text mentions to S&P Capital IQ company identifiers and to Wikimedia entities (people, places, events). Supports asynchronous batch annotation with optional person tagging and originating-entity context for financial documents.
-
-- **Human URL:** [https://docs.kensho.com/nerd](https://docs.kensho.com/nerd)
-- **Base URL:** `https://nerd.kensho.com`
-
-#### Tags
-
-- NER
-- Entity Linking
-- NLP
-- Capital IQ
-- Wikimedia
-
-#### Properties
-
-- [OpenAPI](openapi/kensho-nerd-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/kensho-nerd.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-nerd.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://docs.kensho.com/nerd)
-- [API Reference](https://docs.kensho.com/nerd/api)
-- [Overview](https://docs.kensho.com/nerd/overview)
-- [Tutorials](https://docs.kensho.com/nerd/text-annotation)
-- [Authentication](https://docs.kensho.com/authentication)
-- [JSON-LD](json-ld/sp-global-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-### Kensho Scribe Batch API v2
-
-Asynchronous audio and video transcription REST API. POST a media file to start a transcription job, then poll the transcription ID for completion. Optimised for finance and business audio (earnings calls, conferences). Companion real-time WebSocket API and Human-in-the-Loop batch option are documented alongside.
-
-- **Human URL:** [https://docs.kensho.com/scribe/v2/developer-guide](https://docs.kensho.com/scribe/v2/developer-guide)
-- **Base URL:** `https://scribe.kensho.com`
-
-#### Tags
-
-- Speech to Text
-- Transcription
-- Audio
-- Video
-- Batch
-
-#### Properties
-
-- [OpenAPI](openapi/kensho-scribe-batch-v2-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/kensho-scribe-batch-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-scribe-batch-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://docs.kensho.com/scribe/v2/developer-guide)
-- [API Reference](https://docs.kensho.com/scribe/v2/batch-api-specification)
-- [Tutorials](https://docs.kensho.com/scribe/v2/batch-development)
-- [Authentication](https://docs.kensho.com/authentication)
-- [JSON-LD](json-ld/sp-global-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-
-### Kensho Scribe Real Time API
-
-Real-time streaming transcription over a WebSocket at wss://scribe.kensho.com/ws. Clients send an Authenticate message with a Kensho OIDC access token, then StartTranscription with an audio_format (RAW pcm_s16le, 16 kHz, mono), followed by base64-encoded AddData chunks of at most 15 seconds each carrying monotonically increasing sequence_numbers, and finally EndOfStream. The server streams TranscriptionStarted, DataAdded, AddTranscript, EndOfTranscript, and Error messages back over the same socket. This is the only public WebSocket surface S&P Global exposes — Capital IQ Pro, Marketplace, and other market-data feeds are delivered via REST, file/SFTP, Snowflake share, and Databricks share.
-
-- **Human URL:** [https://docs.kensho.com/scribe/v2/developer-guide](https://docs.kensho.com/scribe/v2/developer-guide)
-- **Base URL:** `wss://scribe.kensho.com/ws`
-
-#### Tags
-
-- Speech to Text
-- Transcription
-- WebSocket
-- Streaming
-- Real Time
-- AsyncAPI
-
-#### Properties
-
-- [AsyncAPI](asyncapi/kensho-scribe-realtime-asyncapi.yml) — [AsyncAPI Specification](https://www.asyncapi.com/docs/reference/specification/latest)
-- [Documentation](https://docs.kensho.com/scribe/v2/developer-guide)
-- [API Reference](https://docs.kensho.com/scribe/v2/real-time-api-specification)
-- [Authentication](https://docs.kensho.com/authentication)
-- [JSON-LD](json-ld/sp-global-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [Postman Collection](collections/kensho-extract.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-extract.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-llmready.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-llmready.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-nerd.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-nerd.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-scribe-batch-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-scribe-batch-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-scribe-batch-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-scribe-batch-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### Kensho Scribe Batch API v1
-
-Legacy v1 batch transcription endpoint (POST /api/v1/transcription). Superseded by the v2 batch API which decouples submission from result retrieval. Documented here for customers on the v1 contract.
-
-- **Human URL:** [https://docs.kensho.com/scribe/v1/overview](https://docs.kensho.com/scribe/v1/overview)
-- **Base URL:** `https://scribe.kensho.com`
-
-#### Tags
-
-- Speech to Text
-- Transcription
-- Audio
-- Legacy
-
-#### Properties
-
-- [OpenAPI](openapi/kensho-scribe-batch-v1-openapi.yml) — [OpenAPI Specification](https://spec.openapis.org/oas/latest.html)
-- [Postman Collection](collections/kensho-scribe-batch-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-scribe-batch-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Documentation](https://docs.kensho.com/scribe/v1/overview)
-- [API Reference](https://docs.kensho.com/scribe/v1/batch-api-specification)
-- [Authentication](https://docs.kensho.com/authentication)
-
-### Kensho Grounding Agent (Alpha)
-
-Data retrieval service that translates natural-language queries into structured retrieval tasks across S&P Global AI-ready datasets. Returns answers with source citations linking back to the underlying S&P Global data. Currently Alpha — access by request to commercial@kensho.com. No public OpenAPI yet.
-
-- **Human URL:** [https://docs.kensho.com/grounding/overview](https://docs.kensho.com/grounding/overview)
-
-#### Tags
-
-- Grounding
-- Agents
-- Retrieval
-- Citations
-- Alpha
-
-#### Properties
-
-- [Documentation](https://docs.kensho.com/grounding/overview)
-- [Getting Started](https://docs.kensho.com/grounding/api-guide)
-- [Sign Up](https://kensho.com/grounding)
-- [Postman Collection](collections/kensho-extract.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-extract.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-llmready.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-llmready.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-nerd.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-nerd.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-scribe-batch-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-scribe-batch-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-scribe-batch-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-scribe-batch-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### S&P Capital IQ Pro
-
-Flagship desktop and API platform for S&P Global Market Intelligence — company fundamentals, ownership, transactions, estimates, news, screening, charting, and Office plug-ins. The Capital IQ Pro API is delivered as part of an enterprise subscription rather than as a self-serve developer signup; the LLM-ready API exposes a substantial subset of the same dataset.
-
-- **Human URL:** [https://www.spglobal.com/market-intelligence/en/solutions/products/sp-capital-iq-pro](https://www.spglobal.com/market-intelligence/en/solutions/products/sp-capital-iq-pro)
-
-#### Tags
-
-- Capital IQ
-- Market Intelligence
-- Financial Data
-- Enterprise
-
-#### Properties
-
-- [Documentation](https://www.spglobal.com/market-intelligence/en/solutions/products/sp-capital-iq-pro)
-- [Sign Up](https://www.spglobal.com/market-intelligence/en/contact-us)
-- [Postman Collection](collections/kensho-extract.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-extract.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-llmready.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-llmready.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-nerd.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-nerd.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-scribe-batch-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-scribe-batch-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-scribe-batch-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-scribe-batch-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-### S&P Global Marketplace
-
-Data and analytics catalog spanning S&P Global business units (Market Intelligence, Ratings, Commodity Insights/Platts, Mobility, Sustainable1, Indices, Dow Jones) plus third-party vendors. Distribution mechanisms include Snowflake shares, Databricks shares, file/SFTP delivery, API access, and packaged datasets. The Marketplace is the front door for discovering S&P Global APIs that are sold through enterprise channels.
-
-- **Human URL:** [https://www.marketplace.spglobal.com](https://www.marketplace.spglobal.com)
-
-#### Tags
-
-- Marketplace
-- Data Catalog
-- Distribution
-- Snowflake Share
-- Databricks
-
-#### Properties
-
-- [Documentation](https://www.marketplace.spglobal.com)
-- [Sign Up](https://www.marketplace.spglobal.com/en/sign-up)
-- [Postman Collection](collections/kensho-extract.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-extract.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-llmready.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-llmready.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-nerd.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-nerd.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-scribe-batch-v1.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-scribe-batch-v1.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-- [Postman Collection](collections/kensho-scribe-batch-v2.postman_collection.json) — [Postman Collection 2.1](https://schema.getpostman.com/json/collection/v2.1.0/collection.json)
-- [Open Collection](collections/kensho-scribe-batch-v2.opencollection.json) — [Open Collection 1.0](https://schema.opencollection.com/opencollection/v1.0.0.json)
-
-## Common Properties
-
-- [Portal](https://developer.spglobal.com)
+#### Agentic access (1)
+
+Which operations an agent can call, which act, and which need a human in the loop.
+
+- [Sp Global Agentic Access](https://apis.io/agentic-access/sp-global/sp-global-agentic-access/)
+
+#### JSON Schema (9)
+
+The data models the API reads and writes.
+
+- [Kensho Extract Extraction](https://apis.io/schemas/sp-global/kensho-extract-extraction/)
+- [Kensho LLM-ready API Analyst Recommendation](https://apis.io/schemas/sp-global/kensho-llmready-analyst-recommendation/)
+- [Kensho LLM-ready API Auditor](https://apis.io/schemas/sp-global/kensho-llmready-auditor/)
+- [Kensho LLM-ready API Company Info](https://apis.io/schemas/sp-global/kensho-llmready-company-info/)
+- [Kensho LLM-ready API Cusip](https://apis.io/schemas/sp-global/kensho-llmready-cusip/)
+- [Kensho LLM-ready API Earnings](https://apis.io/schemas/sp-global/kensho-llmready-earnings/)
+- [Kensho LLM-ready API Estimate](https://apis.io/schemas/sp-global/kensho-llmready-estimate/)
+- [Kensho NERD Annotation](https://apis.io/schemas/sp-global/kensho-nerd-annotation/)
+- [Kensho Scribe Transcription](https://apis.io/schemas/sp-global/kensho-scribe-transcription/)
+
+#### JSON Structure (9)
+
+Data models expressed in JSON Structure.
+
+- [Kensho Extract Extraction Structure](https://apis.io/json-structure/sp-global/kensho-extract-extraction-structure/)
+- [Kensho Llmready Analyst Recommendation Structure](https://apis.io/json-structure/sp-global/kensho-llmready-analyst-recommendation-structure/)
+- [Kensho Llmready Auditor Structure](https://apis.io/json-structure/sp-global/kensho-llmready-auditor-structure/)
+- [Kensho Llmready Company Info Structure](https://apis.io/json-structure/sp-global/kensho-llmready-company-info-structure/)
+- [Kensho Llmready Cusip Structure](https://apis.io/json-structure/sp-global/kensho-llmready-cusip-structure/)
+- [Kensho Llmready Earnings Structure](https://apis.io/json-structure/sp-global/kensho-llmready-earnings-structure/)
+- [Kensho Llmready Estimate Structure](https://apis.io/json-structure/sp-global/kensho-llmready-estimate-structure/)
+- [Kensho Nerd Annotation Structure](https://apis.io/json-structure/sp-global/kensho-nerd-annotation-structure/)
+- [Kensho Scribe Transcription Structure](https://apis.io/json-structure/sp-global/kensho-scribe-transcription-structure/)
+
+#### JSON-LD (1)
+
+Linked-data contexts for the provider's vocabulary.
+
+- [Sp Global Context](https://apis.io/jsonld/sp-global/sp-global-context/)
+
+#### Vocabulary (1)
+
+The provider's domain terms, defined.
+
+- [S&P Global Vocabulary](https://apis.io/vocabularies/sp-global/sp-global-vocabulary/)
+
+#### Examples (75)
+
+Example requests and responses.
+
+- [Kensho Extract Get V3 Extractions Download Url Request Id Example](https://apis.io/examples/sp-global/kensho-extract-get-v3-extractions-download-url-request-id-example/)
+- [Kensho Extract Get V3 Extractions Request Id Example](https://apis.io/examples/sp-global/kensho-extract-get-v3-extractions-request-id-example/)
+- [Kensho Extract Post V3 Extractions Example](https://apis.io/examples/sp-global/kensho-extract-post-v3-extractions-example/)
+- [Kensho Extract Post V3 Extractions Upload Url Example](https://apis.io/examples/sp-global/kensho-extract-post-v3-extractions-upload-url-example/)
+- [Kensho Extract Put V3 Extractions Upload Complete Example](https://apis.io/examples/sp-global/kensho-extract-put-v3-extractions-upload-complete-example/)
+- [Kensho Llmready Auditors Create Example](https://apis.io/examples/sp-global/kensho-llmready-auditors-create-example/)
+- [Kensho Llmready Ciqpro Retrieve Example](https://apis.io/examples/sp-global/kensho-llmready-ciqpro-retrieve-example/)
+- [Kensho Llmready Cusip To Identification Triple Example](https://apis.io/examples/sp-global/kensho-llmready-cusip-to-identification-triple-example/)
+- [Kensho Llmready Fundinground Info Advisors Investor Retrieve Example](https://apis.io/examples/sp-global/kensho-llmready-fundinground-info-advisors-investor-retrieve-example/)
+- [Kensho Llmready Fundinground Info Advisors Target Retrieve Example](https://apis.io/examples/sp-global/kensho-llmready-fundinground-info-advisors-target-retrieve-example/)
+- [Kensho Llmready Fundinground Info Retrieve Example](https://apis.io/examples/sp-global/kensho-llmready-fundinground-info-retrieve-example/)
+- [Kensho Llmready Fundingrounds Investor Retrieve Example](https://apis.io/examples/sp-global/kensho-llmready-fundingrounds-investor-retrieve-example/)
+- [Kensho Llmready Fundingrounds Target Retrieve Example](https://apis.io/examples/sp-global/kensho-llmready-fundingrounds-target-retrieve-example/)
+- [Kensho Llmready Get Analyst Recommendations Example](https://apis.io/examples/sp-global/kensho-llmready-get-analyst-recommendations-example/)
+- [Kensho Llmready Get Companies By Business Relationships Example](https://apis.io/examples/sp-global/kensho-llmready-get-companies-by-business-relationships-example/)
+- [Kensho Llmready Get Companies By Gics Code Example](https://apis.io/examples/sp-global/kensho-llmready-get-companies-by-gics-code-example/)
+- [Kensho Llmready Get Companies By Industry Code Example](https://apis.io/examples/sp-global/kensho-llmready-get-companies-by-industry-code-example/)
+- [Kensho Llmready Get Companies By Location Example](https://apis.io/examples/sp-global/kensho-llmready-get-companies-by-location-example/)
+- [Kensho Llmready Get Companies By Simple Industry Example](https://apis.io/examples/sp-global/kensho-llmready-get-companies-by-simple-industry-example/)
+- [Kensho Llmready Get Company Information Example](https://apis.io/examples/sp-global/kensho-llmready-get-company-information-example/)
+- [Kensho Llmready Get Competitors From Company 2 Example](https://apis.io/examples/sp-global/kensho-llmready-get-competitors-from-company-2-example/)
+- [Kensho Llmready Get Competitors From Company Example](https://apis.io/examples/sp-global/kensho-llmready-get-competitors-from-company-example/)
+- [Kensho Llmready Get Consensus Target Price Example](https://apis.io/examples/sp-global/kensho-llmready-get-consensus-target-price-example/)
+- [Kensho Llmready Get Cusip Example](https://apis.io/examples/sp-global/kensho-llmready-get-cusip-example/)
+- [Kensho Llmready Get Earnings Calls Dates Example](https://apis.io/examples/sp-global/kensho-llmready-get-earnings-calls-dates-example/)
+- …and 50 more published on APIs.io
+
+#### Collections (78)
+
+Postman and Open Collection request collections.
+
+- [Kensho Extract API](https://apis.io/collections/sp-global/open-kensho-extract/)
+- [LLM-ready API](https://apis.io/collections/sp-global/open-kensho-llmready/)
+- [NERD Service API](https://apis.io/collections/sp-global/open-kensho-nerd/)
+- [Scribe Batch API](https://apis.io/collections/sp-global/open-kensho-scribe-batch-v1/)
+- [Scribe Batch API](https://apis.io/collections/sp-global/open-kensho-scribe-batch-v2/)
+- [Kensho Extract annotations-async API](https://apis.io/collections/sp-global/open-sp-global-annotations-async-api/)
+- [Kensho Extract annotations-async Auditors API](https://apis.io/collections/sp-global/open-sp-global-auditors-api/)
+- [Kensho Extract annotations-async Ciqpro API](https://apis.io/collections/sp-global/open-sp-global-ciqpro-api/)
+- [Kensho Extract annotations-async Company Groups API](https://apis.io/collections/sp-global/open-sp-global-company-groups-api/)
+- [Kensho Extract annotations-async Competitors API](https://apis.io/collections/sp-global/open-sp-global-competitors-api/)
+- [Kensho Extract annotations-async Cusip API](https://apis.io/collections/sp-global/open-sp-global-cusip-api/)
+- [Kensho Extract annotations-async Earnings API](https://apis.io/collections/sp-global/open-sp-global-earnings-api/)
+- [Kensho Extract annotations-async Estimates API](https://apis.io/collections/sp-global/open-sp-global-estimates-api/)
+- [Kensho Extract annotations-async Extractions API](https://apis.io/collections/sp-global/open-sp-global-extractions-api/)
+- [Kensho Extract annotations-async Fundinground API](https://apis.io/collections/sp-global/open-sp-global-fundinground-api/)
+- [Kensho Extract annotations-async Fundingrounds API](https://apis.io/collections/sp-global/open-sp-global-fundingrounds-api/)
+- [Kensho Extract annotations-async Id API](https://apis.io/collections/sp-global/open-sp-global-id-api/)
+- [Kensho Extract annotations-async Ids API](https://apis.io/collections/sp-global/open-sp-global-ids-api/)
+- [Kensho Extract annotations-async Info API](https://apis.io/collections/sp-global/open-sp-global-info-api/)
+- [Kensho Extract annotations-async Isin API](https://apis.io/collections/sp-global/open-sp-global-isin-api/)
+- [Kensho Extract annotations-async Latest API](https://apis.io/collections/sp-global/open-sp-global-latest-api/)
+- [Kensho Extract annotations-async Line Item API](https://apis.io/collections/sp-global/open-sp-global-line-item-api/)
+- [Kensho Extract annotations-async Market Cap API](https://apis.io/collections/sp-global/open-sp-global-market-cap-api/)
+- [Kensho Extract annotations-async Merger API](https://apis.io/collections/sp-global/open-sp-global-merger-api/)
+- [Kensho Extract annotations-async Mergers API](https://apis.io/collections/sp-global/open-sp-global-mergers-api/)
+- …and 53 more published on APIs.io
+
+#### Overlays (39)
+
+OpenAPI overlays, including conversational phrasing for each operation.
+
+- [Sp Global Annotations Async Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-annotations-async-api-phrasing-overlay/)
+- [Sp Global Auditors Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-auditors-api-phrasing-overlay/)
+- [Sp Global Ciqpro Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-ciqpro-api-phrasing-overlay/)
+- [Sp Global Company Groups Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-company-groups-api-phrasing-overlay/)
+- [Sp Global Competitors Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-competitors-api-phrasing-overlay/)
+- [Sp Global Cusip Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-cusip-api-phrasing-overlay/)
+- [Sp Global Earnings Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-earnings-api-phrasing-overlay/)
+- [Sp Global Estimates Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-estimates-api-phrasing-overlay/)
+- [Sp Global Extract Overlay](https://apis.io/overlays/sp-global/sp-global-extract-overlay/)
+- [Sp Global Extractions Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-extractions-api-phrasing-overlay/)
+- [Sp Global Funding Rounds Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-funding-rounds-api-phrasing-overlay/)
+- [Sp Global Fundinground Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-fundinground-api-phrasing-overlay/)
+- [Sp Global Id Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-id-api-phrasing-overlay/)
+- [Sp Global Ids Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-ids-api-phrasing-overlay/)
+- [Sp Global Info Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-info-api-phrasing-overlay/)
+- [Sp Global Isin Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-isin-api-phrasing-overlay/)
+- [Sp Global Latest Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-latest-api-phrasing-overlay/)
+- [Sp Global Line Item Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-line-item-api-phrasing-overlay/)
+- [Sp Global Llmready Overlay](https://apis.io/overlays/sp-global/sp-global-llmready-overlay/)
+- [Sp Global Market Cap Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-market-cap-api-phrasing-overlay/)
+- [Sp Global Merger Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-merger-api-phrasing-overlay/)
+- [Sp Global Mergers Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-mergers-api-phrasing-overlay/)
+- [Sp Global Nerd Overlay](https://apis.io/overlays/sp-global/sp-global-nerd-overlay/)
+- [Sp Global Price Chart Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-price-chart-api-phrasing-overlay/)
+- [Sp Global Pricing Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-pricing-api-phrasing-overlay/)
+- …and 14 more published on APIs.io
+
+#### Governance rules (3)
+
+Spectral rulesets for the provider's contracts.
+
+- [S&P Global — asyncapi rules](https://apis.io/rules/sp-global/sp-global-asyncapi-spectral-rules/)
+- [S&P Global — jsonschema rules](https://apis.io/rules/sp-global/sp-global-jsonschema-spectral-rules/)
+- [S&P Global API Rules](https://apis.io/rules/sp-global/sp-global-rules/)
+
+#### Security (2)
+
+Authentication, trust centre, and vulnerability disclosure.
+
+- [Sp Global Authentication](https://apis.io/security/sp-global/sp-global-authentication/)
+- [Sp Global Domain Security](https://apis.io/security/sp-global/sp-global-domain-security/)
+
+#### OAuth scopes (1)
+
+The permissions the API asks for.
+
+- [Sp Global Scopes](https://apis.io/scopes/sp-global/sp-global-scopes/)
+
+#### Plans and pricing (1)
+
+Published plans, tiers and prices.
+
+- [Sp Global Plans Pricing](https://apis.io/plans/sp-global/sp-global-plans-pricing/)
+
+#### Rate limits (1)
+
+Published request limits.
+
+- [Sp Global Rate Limits](https://apis.io/rate-limits/sp-global/sp-global-rate-limits/)
+
+#### FinOps (1)
+
+What the API costs to run, by operation.
+
+- [Sp Global Finops](https://apis.io/finops/sp-global/sp-global-finops/)
+
+## Where to find this API
+
+Links to the company's own pages. This repository publishes no copy of their specifications — the canonical document is theirs and lives at the URLs below.
+
+- [Website](https://www.spglobal.com)
 - [Documentation](https://docs.kensho.com)
-- [Marketplace](https://www.marketplace.spglobal.com)
-- [Authentication](https://docs.kensho.com/authentication)
-- [SDK](https://pypi.org/project/kensho-kfinance/)
-- [SDK](https://github.com/kensho-technologies/kfinance)
-- [SDK](https://github.com/kensho-technologies/spglobal-agent-skills)
-- [Code Examples](https://github.com/kensho-technologies/llm-ready-api-examples)
-- [Git Hub](https://github.com/kensho-technologies)
-- [Git Hub](https://github.com/SP-Global)
+- [Sign up](https://www.marketplace.spglobal.com/en/sign-up)
+- [Support](https://www.spglobal.com/market-intelligence/en/contact-us)
 - [Blog](https://www.spglobal.com/en/research-insights)
-- [Blog](https://kensho.com/blog)
-- [Plans](plans/sp-global-plans-pricing.yml)
-- [Rate Limits](rate-limits/sp-global-rate-limits.yml)
-- [Fin Ops](finops/sp-global-finops.yml)
-- [JSON-LD](json-ld/sp-global-context.jsonld) — [JSON-LD](https://www.w3.org/TR/json-ld11/)
-- [JSON Schema](json-schema/kensho-llmready-company-info-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/kensho-extract-extraction-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [JSON Schema](json-schema/kensho-nerd-annotation-schema.json) — [JSON Schema](https://json-schema.org/specification)
-- [Vocabulary](vocabulary/sp-global-vocabulary.yml)
-- [Features](undefined)
-- [Use Cases](undefined)
-- [Integrations](undefined)
-- [Subsidiaries](undefined)
-- [L L Ms Txt](https://developer.spglobal.com/llms.txt)
+- [Terms of service](https://www.spglobal.com/en/terms-of-use)
+- [Privacy policy](https://www.spglobal.com/en/privacy/privacy-policy-english)
+- [Status](https://status.kensho.com)
 
-## Maintainers
+## API Evangelist rating
 
-**FN:** Kin Lane
-**Email:** kin@apievangelist.com
-**Email:** commercial@kensho.com
-**URL:** https://kensho.com
-**Email:** market.intelligence@spglobal.com
-**URL:** https://www.spglobal.com/market-intelligence
+**Kin Score 61.3** — strong · rubric 0.25.0 · scored 2026-10-23
+
+| Facet | Score |
+|---|---|
+| Discoverability | 71.7 |
+| Contract quality | 68.4 |
+| Contract governance | 45.5 |
+| Operational transparency | 36.8 |
+| Developer ergonomics | 89.3 |
+| Access clarity | 35.5 |
+
+**Agent readiness 65.1** — agent-ready (gated down from agent-native)
+
+| Agent-readiness dimension | Result |
+|---|---|
+| Spec Presence | yes |
+| Agentic Access | derived (partial credit) |
+| Reversibility Documented | — |
+| MCP Server | verified |
+| Auth Clarity | served (partial credit) |
+| Idempotency | — |
+| Error Semantics | verified |
+| OpenAPI Examples | verified |
+| Rate Limit Signal | derived (partial credit) |
+| Event Surface Described | yes |
+| Agent Skills | yes |
+| Well Known Catalog | yes |
+| Consent Identity | — |
+| Agent Card | — |
+| Dry Run Mode | — |
+| Delegated Identity | served (partial credit) |
+| Protected Resource Metadata | verified |
+| Dynamic Client Registration | yes |
+| Agentic Commerce | — |
+| Pagination Ratio | na |
+| Operation Distinctiveness | distinct |
+
+**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+
+The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sp-global/](https://apis.io/providers/sp-global/).
+
+## How this profile is made
+
+API Evangelist profiles a company's public API surface the way a developer would find it: the website, developer portal and documentation, the specifications it publishes, its public repositories, and its pricing, status and changelog pages. From that it derives the properties above — contracts split per API, workflows, schemas, collections, governance rules, plans and rate limits — and scores them against the published [Kin Score rubric](https://github.com/api-evangelist/kin-score).
+
+The artifacts are published on [APIs.io](https://apis.io), not in this repository. This repository is the public record for S&P Global: the place to say something is wrong, missing or out of date, and to ask for a re-score or a removal.
+
+## Open an issue
+
+- **Something about this listing** — a wrong description, a missing API, a stale artifact or a question about the rating: [open an issue on this repository](https://github.com/api-evangelist/sp-global/issues/new).
+- **A new API, or one that is not in the catalog yet** — [submit it on APIs.io](https://apis.io/add/).
+- **Anything else** — [the APIs.io inbox](https://github.com/api-search/inbox/issues/new) or [info@apievangelist.com](mailto:info@apievangelist.com).

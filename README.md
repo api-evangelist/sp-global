@@ -85,7 +85,7 @@ Everything profiled for S&P Global is published on APIs.io rather than in this r
 - [S&P Global Marketplace](https://apis.io/apis/sp-global/sp-marketplace/) — Data and analytics catalog spanning S&P Global business units (Market Intelligence, Ratings, Commodity Insights/Platts, Mobility, Sustainable1, Indices, Dow…
 - [S&P Capital IQ Market Intelligence API](https://apis.io/apis/sp-global/market-intelligence/) — Comprehensive financial data API providing access to fundamental data, industry-specific and segment data, valuations and pricing, S&P Global Credit Ratings…
 - [S&P Global Marketplace Catalog API](https://apis.io/apis/sp-global/marketplace-catalog/) — API providing programmatic access to the S&P Global Marketplace catalog of premium fundamental and alternative datasets. Enables discovery and integration…
-- [S&P Global Funding Rounds API](https://apis.io/apis/sp-global/sp-global-funding-rounds-api/) — The Funding Rounds API from S&P Global — 2 operation(s) for funding rounds.
+- [S&P Global Funding Rounds API](https://apis.io/apis/sp-global/sp-global-funding-rounds-api/) — The Funding Rounds API from S&P Global, for funding rounds.
 
 ### Published properties
 
@@ -114,9 +114,9 @@ Model Context Protocol servers that expose the API to agents.
 
 Which operations an agent can call, which act, and which need a human in the loop.
 
-- [Sp Global Agentic Access](https://apis.io/agentic-access/sp-global/sp-global-agentic-access/)
+- [S&P Global Agentic Access](https://apis.io/agentic-access/sp-global/sp-global-agentic-access/)
 
-#### JSON Schema (9)
+#### JSON Schema (20)
 
 The data models the API reads and writes.
 
@@ -129,6 +129,17 @@ The data models the API reads and writes.
 - [Kensho LLM-ready API Estimate](https://apis.io/schemas/sp-global/kensho-llmready-estimate/)
 - [Kensho NERD Annotation](https://apis.io/schemas/sp-global/kensho-nerd-annotation/)
 - [Kensho Scribe Transcription](https://apis.io/schemas/sp-global/kensho-scribe-transcription/)
+- [AuditorRequest](https://apis.io/schemas/sp-global/sp-global-auditor-request/)
+- [AuditorResponse](https://apis.io/schemas/sp-global/sp-global-auditor-response/)
+- [jsonOptions](https://apis.io/schemas/sp-global/sp-global-json-options/)
+- [jsonTranscript](https://apis.io/schemas/sp-global/sp-global-json-transcript/)
+- [mpfdOptions](https://apis.io/schemas/sp-global/sp-global-mpfd-options/)
+- [nerd_job_response](https://apis.io/schemas/sp-global/sp-global-nerd-job-response/)
+- [Output](https://apis.io/schemas/sp-global/sp-global-output/)
+- [PollTranscriptionResponse](https://apis.io/schemas/sp-global/sp-global-poll-transcription-response/)
+- [RoundsOfFunding](https://apis.io/schemas/sp-global/sp-global-rounds-of-funding/)
+- [transcriptionId](https://apis.io/schemas/sp-global/sp-global-transcription-id/)
+- [vttTranscript](https://apis.io/schemas/sp-global/sp-global-vtt-transcript/)
 
 #### JSON Structure (9)
 
@@ -218,36 +229,36 @@ Postman and Open Collection request collections.
 - [Kensho Extract annotations-async Mergers API](https://apis.io/collections/sp-global/open-sp-global-mergers-api/)
 - …and 53 more published on APIs.io
 
-#### Overlays (39)
+#### Overlays (40)
 
 OpenAPI overlays, including conversational phrasing for each operation.
 
-- [Sp Global Annotations Async Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-annotations-async-api-phrasing-overlay/)
-- [Sp Global Auditors Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-auditors-api-phrasing-overlay/)
-- [Sp Global Ciqpro Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-ciqpro-api-phrasing-overlay/)
-- [Sp Global Company Groups Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-company-groups-api-phrasing-overlay/)
-- [Sp Global Competitors Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-competitors-api-phrasing-overlay/)
-- [Sp Global Cusip Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-cusip-api-phrasing-overlay/)
-- [Sp Global Earnings Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-earnings-api-phrasing-overlay/)
-- [Sp Global Estimates Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-estimates-api-phrasing-overlay/)
-- [Sp Global Extract Overlay](https://apis.io/overlays/sp-global/sp-global-extract-overlay/)
-- [Sp Global Extractions Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-extractions-api-phrasing-overlay/)
-- [Sp Global Funding Rounds Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-funding-rounds-api-phrasing-overlay/)
-- [Sp Global Fundinground Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-fundinground-api-phrasing-overlay/)
-- [Sp Global Id Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-id-api-phrasing-overlay/)
-- [Sp Global Ids Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-ids-api-phrasing-overlay/)
-- [Sp Global Info Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-info-api-phrasing-overlay/)
-- [Sp Global Isin Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-isin-api-phrasing-overlay/)
-- [Sp Global Latest Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-latest-api-phrasing-overlay/)
-- [Sp Global Line Item Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-line-item-api-phrasing-overlay/)
-- [Sp Global Llmready Overlay](https://apis.io/overlays/sp-global/sp-global-llmready-overlay/)
-- [Sp Global Market Cap Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-market-cap-api-phrasing-overlay/)
-- [Sp Global Merger Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-merger-api-phrasing-overlay/)
-- [Sp Global Mergers Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-mergers-api-phrasing-overlay/)
-- [Sp Global Nerd Overlay](https://apis.io/overlays/sp-global/sp-global-nerd-overlay/)
-- [Sp Global Price Chart Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-price-chart-api-phrasing-overlay/)
-- [Sp Global Pricing Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-pricing-api-phrasing-overlay/)
-- …and 14 more published on APIs.io
+- [S&P Global Annotations Async Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-annotations-async-api-phrasing-overlay/)
+- [S&P Global Auditors Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-auditors-api-phrasing-overlay/)
+- [S&P Global Ciqpro Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-ciqpro-api-phrasing-overlay/)
+- [S&P Global Company Groups Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-company-groups-api-phrasing-overlay/)
+- [S&P Global Competitors Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-competitors-api-phrasing-overlay/)
+- [S&P Global Cusip Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-cusip-api-phrasing-overlay/)
+- [S&P Global Earnings Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-earnings-api-phrasing-overlay/)
+- [S&P Global Estimates Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-estimates-api-phrasing-overlay/)
+- [S&P Global Extract Overlay](https://apis.io/overlays/sp-global/sp-global-extract-overlay/)
+- [S&P Global Extractions Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-extractions-api-phrasing-overlay/)
+- [S&P Global Funding Rounds Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-funding-rounds-api-phrasing-overlay/)
+- [S&P Global Fundinground Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-fundinground-api-phrasing-overlay/)
+- [S&P Global Id Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-id-api-phrasing-overlay/)
+- [S&P Global Ids Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-ids-api-phrasing-overlay/)
+- [S&P Global Info Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-info-api-phrasing-overlay/)
+- [S&P Global Isin Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-isin-api-phrasing-overlay/)
+- [S&P Global Latest Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-latest-api-phrasing-overlay/)
+- [S&P Global Line Item Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-line-item-api-phrasing-overlay/)
+- [S&P Global Llmready Overlay](https://apis.io/overlays/sp-global/sp-global-llmready-overlay/)
+- [S&P Global Market Cap Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-market-cap-api-phrasing-overlay/)
+- [S&P Global Merger Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-merger-api-phrasing-overlay/)
+- [S&P Global Mergers Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-mergers-api-phrasing-overlay/)
+- [S&P Global Nerd Overlay](https://apis.io/overlays/sp-global/sp-global-nerd-overlay/)
+- [S&P Global Price Chart Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-price-chart-api-phrasing-overlay/)
+- [S&P Global Pricing Api Phrasing Overlay](https://apis.io/overlays/sp-global/sp-global-pricing-api-phrasing-overlay/)
+- …and 15 more published on APIs.io
 
 #### Governance rules (3)
 
@@ -261,32 +272,32 @@ Spectral rulesets for the provider's contracts.
 
 Authentication, trust centre, and vulnerability disclosure.
 
-- [Sp Global Authentication](https://apis.io/security/sp-global/sp-global-authentication/)
-- [Sp Global Domain Security](https://apis.io/security/sp-global/sp-global-domain-security/)
+- [S&P Global Authentication](https://apis.io/security/sp-global/sp-global-authentication/)
+- [S&P Global Domain Security](https://apis.io/security/sp-global/sp-global-domain-security/)
 
 #### OAuth scopes (1)
 
 The permissions the API asks for.
 
-- [Sp Global Scopes](https://apis.io/scopes/sp-global/sp-global-scopes/)
+- [S&P Global Scopes](https://apis.io/scopes/sp-global/sp-global-scopes/)
 
 #### Plans and pricing (1)
 
 Published plans, tiers and prices.
 
-- [Sp Global Plans Pricing](https://apis.io/plans/sp-global/sp-global-plans-pricing/)
+- [S&P Global Plans Pricing](https://apis.io/plans/sp-global/sp-global-plans-pricing/)
 
 #### Rate limits (1)
 
 Published request limits.
 
-- [Sp Global Rate Limits](https://apis.io/rate-limits/sp-global/sp-global-rate-limits/)
+- [S&P Global Rate Limits](https://apis.io/rate-limits/sp-global/sp-global-rate-limits/)
 
 #### FinOps (1)
 
 What the API costs to run, by operation.
 
-- [Sp Global Finops](https://apis.io/finops/sp-global/sp-global-finops/)
+- [S&P Global Finops](https://apis.io/finops/sp-global/sp-global-finops/)
 
 ## Where to find this API
 
@@ -294,6 +305,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 - [Website](https://www.spglobal.com)
 - [Documentation](https://docs.kensho.com)
+- [Getting started](https://docs.kensho.com/authentication/personal-token)
 - [Sign up](https://www.marketplace.spglobal.com/en/sign-up)
 - [Support](https://www.spglobal.com/market-intelligence/en/contact-us)
 - [Blog](https://www.spglobal.com/en/research-insights)
@@ -303,18 +315,18 @@ Links to the company's own pages. This repository publishes no copy of their spe
 
 ## API Evangelist rating
 
-**Kin Score 61.3** — strong · rubric 0.25.0 · scored 2026-10-23
+**Kin Score 58.7** — strong · rubric 0.30.0 · scored 2026-12-05
 
 | Facet | Score |
 |---|---|
 | Discoverability | 71.7 |
-| Contract quality | 68.4 |
+| Contract quality | 68.7 |
 | Contract governance | 45.5 |
-| Operational transparency | 36.8 |
+| Operational transparency | 33.3 |
 | Developer ergonomics | 89.3 |
-| Access clarity | 35.5 |
+| Access clarity | 28.7 |
 
-**Agent readiness 65.1** — agent-ready (gated down from agent-native)
+**Agent readiness 63.7** — agent-ready (gated down from agent-native)
 
 | Agent-readiness dimension | Result |
 |---|---|
@@ -327,7 +339,7 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Error Semantics | verified |
 | OpenAPI Examples | verified |
 | Rate Limit Signal | derived (partial credit) |
-| Event Surface Described | yes |
+| Event Surface Described | verified |
 | Agent Skills | yes |
 | Well Known Catalog | yes |
 | Consent Identity | — |
@@ -339,8 +351,13 @@ Links to the company's own pages. This repository publishes no copy of their spe
 | Agentic Commerce | — |
 | Pagination Ratio | na |
 | Operation Distinctiveness | distinct |
+| MCP Tool Quality | na |
+| Onboarding Descriptor | — |
+| Dns Aid Index | na |
+| Markdown Negotiation | na |
+| Unattended Agent Grants | na |
 
-**Regulatory alignment 31.8** — Horizontal (data, software, accessibility, platform)
+**Regulatory alignment 26.4** — Horizontal (data, software, accessibility, platform)
 
 The rubric is published at [github.com/api-evangelist/kin-score](https://github.com/api-evangelist/kin-score). The per-check breakdown behind these numbers — which checks were earned, partial or missed — along with score history and how this provider compares to its peers, is available at [apis.io/providers/sp-global/](https://apis.io/providers/sp-global/).
 
